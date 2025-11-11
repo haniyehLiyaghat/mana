@@ -1,0 +1,118 @@
+@font-face {
+    src: url(../Fonts/font/YekanBakh-Bold-Fn.woff);
+    src: url(../Fonts/font/YekanBakh-Bold.woff);
+    src: url(../Fonts/font/YekanBakh-Fat.woff);
+    src: url(../Fonts/font/YekanBakh-Heavy.woff);
+    src: url(../Fonts/font/YekanBakh-Light.woff);
+    src: url(../Fonts/font/YekanBakh-Medium.woff);
+    src: url(../Fonts/font/YekanBakh-Regular-Fn.woff);
+    src: url(../Fonts/font/YekanBakh-Regular.woff);
+    font-family: "YekanBakh";
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding: 0 20px; 
+    position: relative;
+    margin: 20px 60px;
+
+  }
+  #activityTitle{
+    text-align: center;
+    color: #333;
+    font-weight: bold;
+    font-family: "YekanBakh";
+  }
+  .box {
+    width: 200px; 
+    height: 180px;
+    background: linear-gradient(135deg, #ffeb3b, #1c999a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    opacity: 0; 
+    transform: translateY(50px); 
+    transition: all 1s ease-out;
+  }
+  
+  
+  .box.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  h2 {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+
+  .box:nth-child(1) {
+    margin-top: 0;
+    margin-left: 50px; 
+  }
+  
+  .box:nth-child(2) {
+    margin-top: 50px;  
+    margin-left: 30px; 
+  }
+  
+  .box:nth-child(3) {
+    margin-top: 100px; 
+    margin-left: 20px;  
+  }
+  
+  .container {
+    flex-direction: row-reverse; 
+  }
+  
+ /* حالت ریسپانسیو */
+@media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .box {
+      width: 180px; 
+      height: 160px; 
+      margin-bottom: 20px; 
+    }
+  
+    .box:nth-child(1),
+    .box:nth-child(2),
+    .box:nth-child(3) {
+      margin-left: 0; 
+      margin-top: 0; 
+    }
+  }
+  
+  #chartTitr{
+    text-align: center;
+    color: #333;
+    font-weight: bold;
+    font-family: "YekanBakh";
+    margin: 3rem ;
+  }
+
+  .image-container {
+    margin: 0 2rem; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+  }
+  
+  .image-container img {
+  height: 60vh;
+  object-fit: cover; 
+  }
+  @media (max-width: 768px) {
+    .image-container img {
+      height: 40vh; 
+    }
+  }
+  
+  

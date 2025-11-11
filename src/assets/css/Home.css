@@ -1,0 +1,286 @@
+@font-face {
+    src: url(../Fonts/font/YekanBakh-Bold-Fn.woff);
+    src: url(../Fonts/font/YekanBakh-Bold.woff);
+    src: url(../Fonts/font/YekanBakh-Fat.woff);
+    src: url(../Fonts/font/YekanBakh-Heavy.woff);
+    src: url(../Fonts/font/YekanBakh-Light.woff);
+    src: url(../Fonts/font/YekanBakh-Medium.woff);
+    src: url(../Fonts/font/YekanBakh-Regular-Fn.woff);
+    src: url(../Fonts/font/YekanBakh-Regular.woff);
+    font-family: "YekanBakh";
+}
+
+body{
+  font-family: "YekanBakh";
+  /* background-color: #e1e7f8; */
+  background-color: #d2ecec;
+}
+progress{
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border: none;
+  background-color: transparent;
+  z-index: 10000;
+  -webkit-appearance: none; /* حذف استایل پیش‌فرض مرورگر */
+  appearance: none;
+  color: #1c999a;
+}
+progress::-webkit-progress-bar{
+  background-color: #ffffff;
+}
+progress::-webkit-progress-value{
+  background-color: #1c999a;
+  color: #1c999a;
+
+}
+progress::-moz-progress-bar {
+  background-color: #1c999a;
+  color: #1c999a;
+}
+#navbar{
+  height: 70px;
+  display: flex;
+  background-color: #ffffff;
+  justify-content: space-between;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+  width: 100% !important;
+  position: fixed;
+  z-index: 3400;
+  top: 0;
+}
+#logo{
+  height: 100%;
+  margin-left: 35px;
+}
+#logoIMG{
+  height: 60px;
+  margin-top: 7.5px
+}
+
+/* @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"); */
+
+:root {
+  --primary-color: #fff;
+  --secondary-color: #1c999a;
+  
+}
+
+*,
+*:after,
+*:before {
+  box-sizing: border-box;
+}
+
+.tabs {
+  display: flex;
+  position: relative;
+  background-color: #b9bfc9;
+  box-shadow: 0 0 1px 0 rgba(24, 94, 224, 0.15),
+    0 6px 12px 0 rgba(24, 94, 224, 0.15);
+  padding: 0.75rem;
+  border-radius: 99px;
+  height: 50px;
+  margin-right: 35px;
+}
+
+.tabs * {
+  z-index: 2;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 55px;
+  width: 70px;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: color 0.15s ease-in;
+  font-size: 16px;
+  position: relative;
+  bottom: 11px;
+}
+
+input[type="radio"]:checked + label {
+  color: var(--primary-color);
+}
+
+input[id="radio-1"]:checked ~ .glider {
+  transform: translateX(0);
+}
+
+input[id="radio-2"]:checked ~ .glider {
+  transform: translateX(100%);
+}
+
+input[id="radio-3"]:checked ~ .glider {
+  transform: translateX(200%);
+}
+
+.glider {
+  position: absolute;
+  display: flex;
+  height: 35px;
+  width: 70px;
+  background-color: var(--secondary-color);
+  z-index: 1;
+  border-radius: 99px;
+  transition: 0.25s ease-out;
+  bottom: 7px;
+}
+
+@media (max-width: 700px) {
+  .tabs {
+    transform: scale(0.6);
+  }
+}
+#experienceTitr{
+  text-align: center;
+  font-family: "YekanBakh";
+  margin-top: 6.5rem;
+  color: #333;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+#experienceTitleItem{
+  margin: 1rem 3rem;
+  display: grid;
+  grid-template-columns: auto auto auto ;
+}
+#experienceCard {
+  text-align: center;
+  position: relative; 
+  color: #fff;
+  height: 170px ;
+  width: 350px; 
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  margin: 15px auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s, border-color 0.3s; 
+  background-color: #ffffffac;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 30px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+#experienceCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("../Picture/Picture1.jpg");
+  background-size: cover;
+  z-index: -1; 
+  border-radius: inherit; 
+  filter: opacity(0.7);
+}
+#experienceCard:hover{
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+  border-color: #1c999a;
+}
+#itemHead{
+  text-align: center;
+  font-size: 1.2rem; 
+  font-weight: bold;
+  color: #333; 
+  padding: 0 10px;
+}
+#itemIcon{
+  margin: auto 12px;
+  background-color: #1c9a9aa8;
+  width: 25px;
+  height: 25px;
+  position: relative;
+  text-align: center;
+  color: #fff;
+  
+}
+#itemIcon:before,
+#itemIcon:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background: #1c9a9a89;
+}
+#itemIcon:before {
+  transform: rotate(30deg);
+}
+#itemIcon:after {
+  transform: rotate(60deg);
+}
+#icon{
+  z-index: 3000;
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#itemContain{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  /* padding: 0 10px ; */
+}
+#containTXT{
+  font-family: "YekanBakh" ;
+  font-size: 16px !important; 
+  color: #333; 
+  text-justify: inherit;
+}
+
+
+
+
+
+#itemMoreBTN{
+  text-align: left;
+  position:relative;
+  left: 20px;
+  /* top: 8px; */
+  /* bottom: 5px; */
+}
+#oval-button {
+  width: 70px; 
+  height: 38px; 
+  background: linear-gradient(0deg, #759d64 0%, #1E3A8A 100%);
+  border-radius: 10px; 
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "YekanBakh" ;
+}
+
+#oval-button:hover {
+  background: #94a5d5;
+  border: 1px solid #1E3A8A;
+  color: #1E3A8A;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4);
+}
+
+
+
+
+

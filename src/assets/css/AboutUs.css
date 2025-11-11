@@ -1,0 +1,72 @@
+
+.about-us-container {
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    margin: 50px 3rem;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-us-content {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    text-align: right;
+  }
+  
+  .about-us-logo {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .about-us-text {
+    max-width: 700px;
+  }
+  
+  .about-us-text h2 {
+    font-family: "YekanBakh", sans-serif;
+    color: #1c999a;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  
+  .about-us-text p {
+    font-family: "YekanBakh", sans-serif;
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+    text-align: justify;
+    margin-top: 10px;
+  }
+  
+  /* حالت ریسپانسیو */
+  @media (max-width: 768px) {
+    .about-us-content {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .about-us-logo {
+      width: 100px;
+    }
+  
+    .about-us-text h2 {
+      font-size: 1.6rem;
+    }
+  
+    .about-us-text p {
+      font-size: 0.95rem;
+    }
+  }
+  
